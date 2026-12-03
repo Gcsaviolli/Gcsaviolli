@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Saviolli GCS monogram</title>
+  <desc id="desc">Geometric monogram in deep violet, old gold and ivory.</desc>
+  <rect width="512" height="512" rx="72" fill="#0B0B0F"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#3D2A5E" stroke-width="18"/>
+  <path d="M390 124 A190 190 0 1 0 390 388" fill="none" stroke="#A8863F" stroke-width="18" stroke-linecap="square"/>
+  <path d="M324 190 H258 C210 190 180 220 180 256 C180 294 209 322 248 322 H322 V266 H270" fill="none" stroke="#F5EFE3" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M334 205 C317 185 292 176 266 181 C237 187 222 205 224 226 C226 247 246 255 278 263 C311 271 330 282 329 305 C328 330 302 346 271 344 C246 343 224 333 209 317" fill="none" stroke="#A8863F" stroke-width="17" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M256 142 V370" stroke="#3D2A5E" stroke-width="7" opacity=".8"/>
+</svg>
